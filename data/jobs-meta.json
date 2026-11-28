@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T09:58:21.672Z",
-  "totalJobs": 279,
-  "publishedCount": 279,
-  "quarantinedCount": 433,
-  "reviewCount": 433,
-  "privateCount": 279,
+  "updatedAt": "2026-11-28T21:38:26.888Z",
+  "totalJobs": 291,
+  "publishedCount": 291,
+  "quarantinedCount": 448,
+  "reviewCount": 448,
+  "privateCount": 291,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1716,7 +1716,8 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-iocl",
@@ -1746,8 +1747,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 25
     },
     {
       "source": "govt-upsc",
@@ -2114,7 +2114,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 7
     },
     {
       "source": "keka-tekmindz",
@@ -2630,7 +2630,7 @@
       "source": "lever-soum",
       "name": "Soum",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-spotify",
@@ -2732,7 +2732,7 @@
       "source": "lever-xsolla",
       "name": "Xsolla",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 3
     },
     {
       "source": "lever-yuno",
@@ -2761,10 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
+    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 26,
+  "prunedPages": 43,
   "status": "healthy"
 }
