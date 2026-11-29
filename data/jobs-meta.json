@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T21:38:26.888Z",
-  "totalJobs": 291,
-  "publishedCount": 291,
-  "quarantinedCount": 448,
-  "reviewCount": 448,
-  "privateCount": 291,
+  "updatedAt": "2026-11-29T10:01:06.003Z",
+  "totalJobs": 293,
+  "publishedCount": 293,
+  "quarantinedCount": 403,
+  "reviewCount": 403,
+  "privateCount": 293,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1704,7 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 16
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1747,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 25
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2750,7 +2751,7 @@
       "source": "lever-zeta",
       "name": "Zeta",
       "kind": "lever",
-      "fetched": 8
+      "fetched": 0
     },
     {
       "source": "lever-zoox",
@@ -2761,10 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
+    "SBI",
     "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 43,
+  "prunedPages": 36,
   "status": "healthy"
 }
