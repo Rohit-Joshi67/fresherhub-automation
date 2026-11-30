@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-29T21:38:40.871Z",
-  "totalJobs": 288,
-  "publishedCount": 288,
-  "quarantinedCount": 458,
-  "reviewCount": 458,
-  "privateCount": 288,
+  "updatedAt": "2026-11-30T11:18:07.260Z",
+  "totalJobs": 286,
+  "publishedCount": 286,
+  "quarantinedCount": 423,
+  "reviewCount": 423,
+  "privateCount": 286,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -575,7 +575,7 @@
       "source": "ashby-posthog",
       "name": "PostHog",
       "kind": "ashby",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "ashby-prefect",
@@ -641,7 +641,7 @@
       "source": "ashby-runpod",
       "name": "RunPod",
       "kind": "ashby",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "ashby-runwayml",
@@ -857,7 +857,7 @@
       "source": "gh-adyen",
       "name": "Adyen",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-affirm",
@@ -1217,7 +1217,7 @@
       "source": "gh-highradius",
       "name": "HighRadius",
       "kind": "greenhouse",
-      "fetched": 15
+      "fetched": 14
     },
     {
       "source": "gh-honeycomb",
@@ -1325,7 +1325,7 @@
       "source": "gh-monzo",
       "name": "Monzo",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-n26",
@@ -1349,7 +1349,7 @@
       "source": "gh-newrelic",
       "name": "New Relic",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-nextdoor",
@@ -1445,7 +1445,7 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-reddit",
@@ -1649,7 +1649,7 @@
       "source": "gh-vercel",
       "name": "Vercel",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-webflow",
@@ -1704,7 +1704,8 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 16
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1746,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 25
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -1813,7 +1815,7 @@
       "source": "keka-brandstory",
       "name": "BrandStory",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "keka-clickpost",
@@ -1885,7 +1887,7 @@
       "source": "keka-fynd",
       "name": "Fynd",
       "kind": "keka",
-      "fetched": 10
+      "fetched": 8
     },
     {
       "source": "keka-gameberry",
@@ -2053,7 +2055,7 @@
       "source": "keka-saneforce",
       "name": "SANeForce",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "keka-signzy",
@@ -2293,7 +2295,7 @@
       "source": "lever-cred",
       "name": "CRED",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-cscgeneration2",
@@ -2329,7 +2331,7 @@
       "source": "lever-fampay",
       "name": "FamPay",
       "kind": "lever",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "lever-fi",
@@ -2449,7 +2451,7 @@
       "source": "lever-meesho",
       "name": "Meesho",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "lever-mindtickle",
@@ -2533,7 +2535,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 27
+      "fetched": 26
     },
     {
       "source": "lever-pigment",
@@ -2737,7 +2739,7 @@
       "source": "lever-yuno",
       "name": "Yuno",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-zaimler",
@@ -2760,9 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "UPSC"
+    "SBI",
+    "UPSC",
+    "C-DAC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 18,
+  "prunedPages": 7,
   "status": "healthy"
 }
