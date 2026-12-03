@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T12:21:19.728Z",
-  "totalJobs": 275,
-  "publishedCount": 275,
-  "quarantinedCount": 419,
-  "reviewCount": 419,
-  "privateCount": 275,
+  "updatedAt": "2026-12-03T16:23:38.895Z",
+  "totalJobs": 272,
+  "publishedCount": 272,
+  "quarantinedCount": 447,
+  "reviewCount": 447,
+  "privateCount": 272,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "ashby-astronomer",
@@ -251,7 +251,7 @@
       "source": "ashby-drivewealth",
       "name": "DriveWealth",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-dust",
@@ -263,7 +263,7 @@
       "source": "ashby-elevenlabs",
       "name": "ElevenLabs",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "ashby-fireworks",
@@ -449,7 +449,7 @@
       "source": "ashby-moderntreasury",
       "name": "Modern Treasury",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-montecarlodata",
@@ -593,7 +593,7 @@
       "source": "ashby-ramp",
       "name": "Ramp",
       "kind": "ashby",
-      "fetched": 14
+      "fetched": 9
     },
     {
       "source": "ashby-rasa",
@@ -665,7 +665,7 @@
       "source": "ashby-sarvam",
       "name": "Sarvam AI",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "ashby-semgrep",
@@ -857,13 +857,13 @@
       "source": "gh-adyen",
       "name": "Adyen",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 31
+      "fetched": 32
     },
     {
       "source": "gh-affle",
@@ -911,7 +911,7 @@
       "source": "gh-appsflyer",
       "name": "AppsFlyer",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-asana",
@@ -1133,7 +1133,7 @@
       "source": "gh-fastly",
       "name": "Fastly",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-figma",
@@ -1439,19 +1439,19 @@
       "source": "gh-qualtrics",
       "name": "Qualtrics",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 4
     },
     {
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-reddit",
       "name": "Reddit",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "gh-remote",
@@ -1505,13 +1505,13 @@
       "source": "gh-sezzle",
       "name": "Sezzle",
       "kind": "greenhouse",
-      "fetched": 22
+      "fetched": 27
     },
     {
       "source": "gh-shifttechnology",
       "name": "Shift Technology",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-sigmacomputing",
@@ -1553,7 +1553,7 @@
       "source": "gh-stage",
       "name": "Stage",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 5
     },
     {
       "source": "gh-storyblok",
@@ -1577,7 +1577,7 @@
       "source": "gh-taboola",
       "name": "Taboola",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-tenstorrent",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 22
+      "fetched": 21
     },
     {
       "source": "gh-twitch",
@@ -1685,7 +1685,7 @@
       "source": "gh-zoominfo",
       "name": "ZoomInfo",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 6
     },
     {
       "source": "gh-zscaler",
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1748,8 +1747,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 25
     },
     {
       "source": "govt-upsc",
@@ -1768,7 +1766,7 @@
       "source": "keka-10decoders",
       "name": "10Decoders",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 2
     },
     {
       "source": "keka-academian",
@@ -1888,7 +1886,7 @@
       "source": "keka-fynd",
       "name": "Fynd",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 7
     },
     {
       "source": "keka-gameberry",
@@ -1954,7 +1952,7 @@
       "source": "keka-lambdatest",
       "name": "LambdaTest",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "keka-logicwind",
@@ -2116,7 +2114,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 7
+      "fetched": 8
     },
     {
       "source": "keka-tekmindz",
@@ -2350,7 +2348,7 @@
       "source": "lever-filevine",
       "name": "Filevine",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-fly",
@@ -2452,7 +2450,7 @@
       "source": "lever-meesho",
       "name": "Meesho",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "lever-mindtickle",
@@ -2512,7 +2510,7 @@
       "source": "lever-olo",
       "name": "Olo",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "lever-oowlish",
@@ -2536,7 +2534,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 25
+      "fetched": 26
     },
     {
       "source": "lever-pigment",
@@ -2722,7 +2720,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 15
+      "fetched": 17
     },
     {
       "source": "lever-workwave",
@@ -2763,12 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "C-DAC",
-    "SBI",
     "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 32,
+  "prunedPages": 8,
   "status": "healthy"
 }
