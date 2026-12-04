@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-03T16:23:38.895Z",
-  "totalJobs": 272,
-  "publishedCount": 272,
-  "quarantinedCount": 447,
-  "reviewCount": 447,
-  "privateCount": 272,
+  "updatedAt": "2026-12-04T13:42:33.188Z",
+  "totalJobs": 274,
+  "publishedCount": 274,
+  "quarantinedCount": 438,
+  "reviewCount": 438,
+  "privateCount": 274,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -593,7 +593,7 @@
       "source": "ashby-ramp",
       "name": "Ramp",
       "kind": "ashby",
-      "fetched": 9
+      "fetched": 17
     },
     {
       "source": "ashby-rasa",
@@ -617,7 +617,7 @@
       "source": "ashby-render",
       "name": "Render",
       "kind": "ashby",
-      "fetched": 11
+      "fetched": 12
     },
     {
       "source": "ashby-replit",
@@ -731,7 +731,7 @@
       "source": "ashby-supabase",
       "name": "Supabase",
       "kind": "ashby",
-      "fetched": 24
+      "fetched": 25
     },
     {
       "source": "ashby-synctera",
@@ -1013,7 +1013,7 @@
       "source": "gh-coinbase",
       "name": "Coinbase",
       "kind": "greenhouse",
-      "fetched": 36
+      "fetched": 41
     },
     {
       "source": "gh-collibra",
@@ -1151,13 +1151,13 @@
       "source": "gh-five9",
       "name": "Five9",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 5
     },
     {
       "source": "gh-fivetran",
       "name": "Fivetran",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "gh-gemini",
@@ -1283,7 +1283,7 @@
       "source": "gh-labelbox",
       "name": "Labelbox",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-launchdarkly",
@@ -1325,7 +1325,7 @@
       "source": "gh-monzo",
       "name": "Monzo",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-n26",
@@ -1349,7 +1349,7 @@
       "source": "gh-newrelic",
       "name": "New Relic",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "gh-nextdoor",
@@ -1367,7 +1367,7 @@
       "source": "gh-okta",
       "name": "Okta",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 6
     },
     {
       "source": "gh-okx",
@@ -1445,13 +1445,13 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-reddit",
       "name": "Reddit",
       "kind": "greenhouse",
-      "fetched": 9
+      "fetched": 10
     },
     {
       "source": "gh-remote",
@@ -1535,7 +1535,7 @@
       "source": "gh-solutions",
       "name": "Cadence",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "gh-sovrn",
@@ -1571,7 +1571,7 @@
       "source": "gh-sumologic",
       "name": "Sumo Logic",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-taboola",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 21
+      "fetched": 22
     },
     {
       "source": "gh-twitch",
@@ -1679,13 +1679,13 @@
       "source": "gh-yipitdata",
       "name": "YipitData",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 5
     },
     {
       "source": "gh-zoominfo",
       "name": "ZoomInfo",
       "kind": "greenhouse",
-      "fetched": 6
+      "fetched": 7
     },
     {
       "source": "gh-zscaler",
@@ -1704,7 +1704,8 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1716,8 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-iocl",
@@ -1747,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 25
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -1892,7 +1893,7 @@
       "source": "keka-gameberry",
       "name": "Gameberry Labs",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "keka-grow",
@@ -1934,7 +1935,7 @@
       "source": "keka-irsl",
       "name": "IRIS RegTech Solutions",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "keka-kapturecrm",
@@ -2348,7 +2349,7 @@
       "source": "lever-filevine",
       "name": "Filevine",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-fly",
@@ -2600,7 +2601,7 @@
       "source": "lever-revealtech",
       "name": "Reveal Group",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-revefi",
@@ -2684,7 +2685,7 @@
       "source": "lever-ttecdigital",
       "name": "TTEC Digital",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 3
     },
     {
       "source": "lever-turgonai",
@@ -2720,7 +2721,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 17
+      "fetched": 16
     },
     {
       "source": "lever-workwave",
@@ -2750,7 +2751,7 @@
       "source": "lever-zeta",
       "name": "Zeta",
       "kind": "lever",
-      "fetched": 7
+      "fetched": 8
     },
     {
       "source": "lever-zoox",
@@ -2761,10 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "IBPS",
-    "UPSC"
+    "SBI",
+    "UPSC",
+    "C-DAC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 8,
+  "prunedPages": 32,
   "status": "healthy"
 }
