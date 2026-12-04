@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T13:42:33.188Z",
-  "totalJobs": 274,
-  "publishedCount": 274,
-  "quarantinedCount": 438,
-  "reviewCount": 438,
-  "privateCount": 274,
+  "updatedAt": "2026-12-04T21:54:41.303Z",
+  "totalJobs": 290,
+  "publishedCount": 290,
+  "quarantinedCount": 467,
+  "reviewCount": 467,
+  "privateCount": 290,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -281,7 +281,7 @@
       "source": "ashby-freshpaint",
       "name": "Freshpaint",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-furtherai",
@@ -731,7 +731,7 @@
       "source": "ashby-supabase",
       "name": "Supabase",
       "kind": "ashby",
-      "fetched": 25
+      "fetched": 26
     },
     {
       "source": "ashby-synctera",
@@ -761,7 +761,7 @@
       "source": "ashby-tensorwave",
       "name": "TensorWave",
       "kind": "ashby",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "ashby-tilthq",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 32
+      "fetched": 36
     },
     {
       "source": "gh-affle",
@@ -1151,7 +1151,7 @@
       "source": "gh-five9",
       "name": "Five9",
       "kind": "greenhouse",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "gh-fivetran",
@@ -1319,7 +1319,7 @@
       "source": "gh-mongodb",
       "name": "MongoDB",
       "kind": "greenhouse",
-      "fetched": 9
+      "fetched": 0
     },
     {
       "source": "gh-monzo",
@@ -1349,7 +1349,7 @@
       "source": "gh-newrelic",
       "name": "New Relic",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-nextdoor",
@@ -1397,7 +1397,7 @@
       "source": "gh-pinterest",
       "name": "Pinterest",
       "kind": "greenhouse",
-      "fetched": 11
+      "fetched": 10
     },
     {
       "source": "gh-planetscale",
@@ -1451,7 +1451,7 @@
       "source": "gh-reddit",
       "name": "Reddit",
       "kind": "greenhouse",
-      "fetched": 10
+      "fetched": 9
     },
     {
       "source": "gh-remote",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 22
+      "fetched": 18
     },
     {
       "source": "gh-twitch",
@@ -1691,7 +1691,7 @@
       "source": "gh-zscaler",
       "name": "Zscaler",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 14
     },
     {
       "source": "govt-bpcl",
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 16
     },
     {
       "source": "govt-hpcl",
@@ -1717,7 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 9
     },
     {
       "source": "govt-iocl",
@@ -1747,8 +1746,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 25
     },
     {
       "source": "govt-upsc",
@@ -2523,7 +2521,7 @@
       "source": "lever-outreach",
       "name": "Outreach",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "lever-palantir",
@@ -2601,7 +2599,7 @@
       "source": "lever-revealtech",
       "name": "Reveal Group",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-revefi",
@@ -2762,11 +2760,9 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
-    "UPSC",
-    "C-DAC"
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 32,
+  "prunedPages": 6,
   "status": "healthy"
 }
