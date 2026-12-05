@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-04T21:54:41.303Z",
-  "totalJobs": 290,
-  "publishedCount": 290,
-  "quarantinedCount": 467,
-  "reviewCount": 467,
-  "privateCount": 290,
+  "updatedAt": "2026-12-05T10:24:00.200Z",
+  "totalJobs": 276,
+  "publishedCount": 276,
+  "quarantinedCount": 471,
+  "reviewCount": 471,
+  "privateCount": 276,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -761,7 +761,7 @@
       "source": "ashby-tensorwave",
       "name": "TensorWave",
       "kind": "ashby",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "ashby-tilthq",
@@ -1157,7 +1157,7 @@
       "source": "gh-fivetran",
       "name": "Fivetran",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-gemini",
@@ -1716,7 +1716,8 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 9
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-iocl",
@@ -2053,7 +2054,7 @@
       "source": "keka-saneforce",
       "name": "SANeForce",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "keka-signzy",
@@ -2760,9 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
+    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 6,
+  "prunedPages": 12,
   "status": "healthy"
 }
