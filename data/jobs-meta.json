@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T10:24:00.200Z",
-  "totalJobs": 276,
-  "publishedCount": 276,
-  "quarantinedCount": 471,
-  "reviewCount": 471,
-  "privateCount": 276,
+  "updatedAt": "2026-12-05T21:49:20.043Z",
+  "totalJobs": 293,
+  "publishedCount": 293,
+  "quarantinedCount": 454,
+  "reviewCount": 454,
+  "privateCount": 293,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -2765,6 +2765,6 @@
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 12,
+  "prunedPages": 5,
   "status": "healthy"
 }
