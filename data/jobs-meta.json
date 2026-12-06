@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-05T21:49:20.043Z",
-  "totalJobs": 293,
-  "publishedCount": 293,
-  "quarantinedCount": 454,
-  "reviewCount": 454,
-  "privateCount": 293,
+  "updatedAt": "2026-12-06T10:04:39.249Z",
+  "totalJobs": 276,
+  "publishedCount": 276,
+  "quarantinedCount": 480,
+  "reviewCount": 480,
+  "privateCount": 276,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1716,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 9
     },
     {
       "source": "govt-iocl",
@@ -2761,10 +2760,9 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 5,
+  "prunedPages": 8,
   "status": "healthy"
 }
