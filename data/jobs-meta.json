@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T17:49:30.707Z",
-  "totalJobs": 254,
-  "publishedCount": 254,
-  "quarantinedCount": 416,
-  "reviewCount": 416,
-  "privateCount": 254,
+  "updatedAt": "2026-12-12T16:42:09.814Z",
+  "totalJobs": 259,
+  "publishedCount": 259,
+  "quarantinedCount": 468,
+  "reviewCount": 468,
+  "privateCount": 259,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 7
+      "fetched": 6
     },
     {
       "source": "ashby-astronomer",
@@ -569,7 +569,7 @@
       "source": "ashby-plaid",
       "name": "Plaid",
       "kind": "ashby",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "ashby-posthog",
@@ -1013,7 +1013,7 @@
       "source": "gh-coinbase",
       "name": "Coinbase",
       "kind": "greenhouse",
-      "fetched": 33
+      "fetched": 31
     },
     {
       "source": "gh-collibra",
@@ -1061,7 +1061,7 @@
       "source": "gh-datadog",
       "name": "Datadog",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "gh-dataiku",
@@ -1475,7 +1475,7 @@
       "source": "gh-roblox",
       "name": "Roblox",
       "kind": "greenhouse",
-      "fetched": 11
+      "fetched": 12
     },
     {
       "source": "gh-rti",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 18
+      "fetched": 19
     },
     {
       "source": "gh-twitch",
@@ -1716,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 8
     },
     {
       "source": "govt-iocl",
@@ -1747,8 +1746,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 25
     },
     {
       "source": "govt-upsc",
@@ -1761,8 +1759,7 @@
       "source": "hiredoor",
       "name": "HireDoor",
       "kind": "hiredoor",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 31
     },
     {
       "source": "keka-10decoders",
@@ -2116,7 +2113,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 8
     },
     {
       "source": "keka-tekmindz",
@@ -2314,7 +2311,7 @@
       "source": "lever-entrata",
       "name": "Entrata",
       "kind": "lever",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "lever-everbridge",
@@ -2763,12 +2760,9 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
-    "IBPS",
-    "UPSC",
-    "HireDoor"
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 42,
+  "prunedPages": 47,
   "status": "healthy"
 }
