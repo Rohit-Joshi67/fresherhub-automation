@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T16:42:09.814Z",
-  "totalJobs": 259,
-  "publishedCount": 259,
-  "quarantinedCount": 468,
-  "reviewCount": 468,
-  "privateCount": 259,
+  "updatedAt": "2026-12-13T15:44:29.164Z",
+  "totalJobs": 261,
+  "publishedCount": 261,
+  "quarantinedCount": 440,
+  "reviewCount": 440,
+  "privateCount": 261,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -911,7 +911,7 @@
       "source": "gh-appsflyer",
       "name": "AppsFlyer",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-asana",
@@ -1704,7 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 17
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1716,7 +1716,8 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 8
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-iocl",
@@ -2760,9 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
+    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 47,
+  "prunedPages": 57,
   "status": "healthy"
 }
