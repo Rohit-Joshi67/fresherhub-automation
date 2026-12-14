@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-13T15:44:29.164Z",
-  "totalJobs": 261,
-  "publishedCount": 261,
-  "quarantinedCount": 440,
-  "reviewCount": 440,
-  "privateCount": 261,
+  "updatedAt": "2026-12-14T17:02:35.400Z",
+  "totalJobs": 279,
+  "publishedCount": 279,
+  "quarantinedCount": 412,
+  "reviewCount": 412,
+  "privateCount": 279,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -875,7 +875,7 @@
       "source": "gh-airbnb",
       "name": "Airbnb",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-airtable",
@@ -1061,7 +1061,7 @@
       "source": "gh-datadog",
       "name": "Datadog",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 4
     },
     {
       "source": "gh-dataiku",
@@ -1133,13 +1133,13 @@
       "source": "gh-fastly",
       "name": "Fastly",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-figma",
       "name": "Figma",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-fireblocks",
@@ -1175,7 +1175,7 @@
       "source": "gh-gitlab",
       "name": "GitLab",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 8
     },
     {
       "source": "gh-glance",
@@ -1571,7 +1571,7 @@
       "source": "gh-sumologic",
       "name": "Sumo Logic",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-taboola",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 19
+      "fetched": 20
     },
     {
       "source": "gh-twitch",
@@ -1685,13 +1685,13 @@
       "source": "gh-zoominfo",
       "name": "ZoomInfo",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 7
     },
     {
       "source": "gh-zscaler",
       "name": "Zscaler",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 10
     },
     {
       "source": "govt-bpcl",
@@ -1747,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 25
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2018,7 +2019,7 @@
       "source": "keka-prismforce",
       "name": "Prismforce",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-proclinkconsulting",
@@ -2294,7 +2295,7 @@
       "source": "lever-cred",
       "name": "CRED",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "lever-cscgeneration2",
@@ -2534,7 +2535,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 27
+      "fetched": 28
     },
     {
       "source": "lever-pigment",
@@ -2720,7 +2721,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 16
+      "fetched": 17
     },
     {
       "source": "lever-workwave",
@@ -2761,10 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "IBPS",
-    "UPSC"
+    "SBI",
+    "UPSC",
+    "IBPS"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 57,
+  "prunedPages": 73,
   "status": "healthy"
 }
