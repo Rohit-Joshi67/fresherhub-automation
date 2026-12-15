@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T17:02:35.400Z",
-  "totalJobs": 279,
-  "publishedCount": 279,
-  "quarantinedCount": 412,
-  "reviewCount": 412,
-  "privateCount": 279,
+  "updatedAt": "2026-12-15T21:23:40.712Z",
+  "totalJobs": 268,
+  "publishedCount": 268,
+  "quarantinedCount": 455,
+  "reviewCount": 455,
+  "privateCount": 268,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 6
+      "fetched": 5
     },
     {
       "source": "ashby-astronomer",
@@ -173,7 +173,7 @@
       "source": "ashby-column",
       "name": "Column",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "ashby-composio",
@@ -593,7 +593,7 @@
       "source": "ashby-ramp",
       "name": "Ramp",
       "kind": "ashby",
-      "fetched": 17
+      "fetched": 16
     },
     {
       "source": "ashby-rasa",
@@ -755,7 +755,7 @@
       "source": "ashby-temporal",
       "name": "Temporal",
       "kind": "ashby",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "ashby-tensorwave",
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "gh-adyen",
@@ -911,7 +911,7 @@
       "source": "gh-appsflyer",
       "name": "AppsFlyer",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-asana",
@@ -1013,7 +1013,7 @@
       "source": "gh-coinbase",
       "name": "Coinbase",
       "kind": "greenhouse",
-      "fetched": 31
+      "fetched": 26
     },
     {
       "source": "gh-collibra",
@@ -1061,7 +1061,7 @@
       "source": "gh-datadog",
       "name": "Datadog",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "gh-dataiku",
@@ -1097,7 +1097,7 @@
       "source": "gh-dropbox",
       "name": "Dropbox",
       "kind": "greenhouse",
-      "fetched": 10
+      "fetched": 12
     },
     {
       "source": "gh-druva",
@@ -1139,7 +1139,7 @@
       "source": "gh-figma",
       "name": "Figma",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-fireblocks",
@@ -1193,7 +1193,7 @@
       "source": "gh-groww",
       "name": "Groww",
       "kind": "greenhouse",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "gh-gusto",
@@ -1217,7 +1217,7 @@
       "source": "gh-highradius",
       "name": "HighRadius",
       "kind": "greenhouse",
-      "fetched": 12
+      "fetched": 14
     },
     {
       "source": "gh-honeycomb",
@@ -1487,7 +1487,7 @@
       "source": "gh-salesloft",
       "name": "Salesloft",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-scaleai",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 20
+      "fetched": 15
     },
     {
       "source": "gh-twitch",
@@ -1697,14 +1697,13 @@
       "source": "govt-bpcl",
       "name": "BPCL",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 19
     },
     {
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 17
     },
     {
       "source": "govt-hpcl",
@@ -1767,7 +1766,7 @@
       "source": "keka-10decoders",
       "name": "10Decoders",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 11
     },
     {
       "source": "keka-academian",
@@ -2061,7 +2060,7 @@
       "source": "keka-signzy",
       "name": "Signzy",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "keka-sisinty",
@@ -2115,7 +2114,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "keka-tekmindz",
@@ -2145,7 +2144,7 @@
       "source": "keka-valorem",
       "name": "FloBiz",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "keka-voidsolutions",
@@ -2601,7 +2600,7 @@
       "source": "lever-revealtech",
       "name": "Reveal Group",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-revefi",
@@ -2721,7 +2720,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 17
+      "fetched": 16
     },
     {
       "source": "lever-workwave",
@@ -2761,12 +2760,11 @@
     }
   ],
   "sitesSkippedByRobots": [
-    "BPCL",
     "SBI",
     "UPSC",
     "IBPS"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 73,
+  "prunedPages": 37,
   "status": "healthy"
 }
