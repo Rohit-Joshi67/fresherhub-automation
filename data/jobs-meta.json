@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T13:18:41.914Z",
-  "totalJobs": 267,
-  "publishedCount": 267,
-  "quarantinedCount": 460,
-  "reviewCount": 460,
-  "privateCount": 267,
+  "updatedAt": "2026-12-16T22:08:28.173Z",
+  "totalJobs": 276,
+  "publishedCount": 276,
+  "quarantinedCount": 440,
+  "reviewCount": 440,
+  "privateCount": 276,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -305,7 +305,7 @@
       "source": "ashby-harvey",
       "name": "Harvey",
       "kind": "ashby",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "ashby-hex",
@@ -785,7 +785,7 @@
       "source": "ashby-vanta",
       "name": "Vanta",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-vapi",
@@ -911,7 +911,7 @@
       "source": "gh-appsflyer",
       "name": "AppsFlyer",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-asana",
@@ -1217,7 +1217,7 @@
       "source": "gh-highradius",
       "name": "HighRadius",
       "kind": "greenhouse",
-      "fetched": 13
+      "fetched": 12
     },
     {
       "source": "gh-honeycomb",
@@ -1397,7 +1397,7 @@
       "source": "gh-pinterest",
       "name": "Pinterest",
       "kind": "greenhouse",
-      "fetched": 9
+      "fetched": 7
     },
     {
       "source": "gh-planetscale",
@@ -1475,7 +1475,7 @@
       "source": "gh-roblox",
       "name": "Roblox",
       "kind": "greenhouse",
-      "fetched": 12
+      "fetched": 10
     },
     {
       "source": "gh-rti",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 16
+      "fetched": 15
     },
     {
       "source": "gh-twitch",
@@ -1746,8 +1746,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -2408,7 +2407,7 @@
       "source": "lever-jumpcloud",
       "name": "JumpCloud",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "lever-lalamove",
@@ -2760,11 +2759,10 @@
     }
   ],
   "sitesSkippedByRobots": [
-    "SBI",
     "UPSC",
     "IBPS"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 1,
+  "prunedPages": 4,
   "status": "healthy"
 }
