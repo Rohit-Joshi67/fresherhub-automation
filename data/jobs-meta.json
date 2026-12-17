@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T22:08:28.173Z",
-  "totalJobs": 276,
-  "publishedCount": 276,
-  "quarantinedCount": 440,
-  "reviewCount": 440,
-  "privateCount": 276,
+  "updatedAt": "2026-12-17T08:13:10.702Z",
+  "totalJobs": 282,
+  "publishedCount": 282,
+  "quarantinedCount": 398,
+  "reviewCount": 398,
+  "privateCount": 282,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -305,7 +305,7 @@
       "source": "ashby-harvey",
       "name": "Harvey",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-hex",
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-adyen",
@@ -1139,7 +1139,7 @@
       "source": "gh-figma",
       "name": "Figma",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-fireblocks",
@@ -1247,7 +1247,7 @@
       "source": "gh-instacart",
       "name": "Instacart",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "gh-intercom",
@@ -1697,13 +1697,15 @@
       "source": "govt-bpcl",
       "name": "BPCL",
       "kind": "govt",
-      "fetched": 19
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 17
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1746,7 +1748,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2113,7 +2116,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 9
+      "fetched": 8
     },
     {
       "source": "keka-tekmindz",
@@ -2131,7 +2134,7 @@
       "source": "keka-toddle",
       "name": "Toddle",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "keka-truagency",
@@ -2759,10 +2762,13 @@
     }
   ],
   "sitesSkippedByRobots": [
+    "BPCL",
+    "SBI",
     "UPSC",
+    "C-DAC",
     "IBPS"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 4,
+  "prunedPages": 0,
   "status": "healthy"
 }
