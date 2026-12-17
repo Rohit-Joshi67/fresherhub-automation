@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-17T08:13:10.702Z",
-  "totalJobs": 282,
-  "publishedCount": 282,
-  "quarantinedCount": 398,
-  "reviewCount": 398,
-  "privateCount": 282,
+  "updatedAt": "2026-12-17T18:53:58.867Z",
+  "totalJobs": 271,
+  "publishedCount": 271,
+  "quarantinedCount": 427,
+  "reviewCount": 427,
+  "privateCount": 271,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "gh-adyen",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 31
+      "fetched": 30
     },
     {
       "source": "gh-affle",
@@ -1061,7 +1061,7 @@
       "source": "gh-datadog",
       "name": "Datadog",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "gh-dataiku",
@@ -1175,7 +1175,7 @@
       "source": "gh-gitlab",
       "name": "GitLab",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 5
     },
     {
       "source": "gh-glance",
@@ -1217,7 +1217,7 @@
       "source": "gh-highradius",
       "name": "HighRadius",
       "kind": "greenhouse",
-      "fetched": 12
+      "fetched": 11
     },
     {
       "source": "gh-honeycomb",
@@ -1325,7 +1325,7 @@
       "source": "gh-monzo",
       "name": "Monzo",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "gh-n26",
@@ -1439,7 +1439,7 @@
       "source": "gh-qualtrics",
       "name": "Qualtrics",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 5
     },
     {
       "source": "gh-razorpay",
@@ -1451,7 +1451,7 @@
       "source": "gh-reddit",
       "name": "Reddit",
       "kind": "greenhouse",
-      "fetched": 11
+      "fetched": 10
     },
     {
       "source": "gh-remote",
@@ -1505,7 +1505,7 @@
       "source": "gh-sezzle",
       "name": "Sezzle",
       "kind": "greenhouse",
-      "fetched": 21
+      "fetched": 15
     },
     {
       "source": "gh-shifttechnology",
@@ -1625,7 +1625,7 @@
       "source": "gh-twilio",
       "name": "Twilio",
       "kind": "greenhouse",
-      "fetched": 15
+      "fetched": 16
     },
     {
       "source": "gh-twitch",
@@ -1685,7 +1685,7 @@
       "source": "gh-zoominfo",
       "name": "ZoomInfo",
       "kind": "greenhouse",
-      "fetched": 6
+      "fetched": 7
     },
     {
       "source": "gh-zscaler",
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 17
     },
     {
       "source": "govt-hpcl",
@@ -1717,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 10
     },
     {
       "source": "govt-iocl",
@@ -1774,7 +1772,7 @@
       "source": "keka-academian",
       "name": "Academian",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "keka-acsii",
@@ -2764,11 +2762,9 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "SBI",
-    "UPSC",
-    "C-DAC",
-    "IBPS"
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 0,
+  "prunedPages": 42,
   "status": "healthy"
 }
