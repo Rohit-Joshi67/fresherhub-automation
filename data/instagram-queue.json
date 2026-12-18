@@ -1,295 +1,151 @@
 [
   {
-    "page": "/docs/jobs/academian-trainee-software-engineer.html",
-    "company": "Academian",
-    "title": "Trainee Software Engineer",
-    "apply_url": "https://academian.keka.com/careers/jobdetails/174397",
-    "headline": "Trainee Software Engineer @ Academian",
-    "subheadline": "Pune | Internship",
+    "page": "/docs/jobs/niyo-product-builder-intern.html",
+    "company": "Niyo",
+    "title": "Product Builder Intern",
+    "apply_url": "https://niyo.keka.com/careers/jobdetails/100995",
+    "headline": "Product Builder Intern @ Niyo",
+    "subheadline": "Bengaluru | Internship",
     "key_points": [
-      "Role Overview: We are looking for enthusiastic freshers with foundational knowledge and basic exposure to programming, software development, databases and web technologies.",
-      "Collaborate with team members to understand requirements and implement solutions.",
-      "Required Skills & Qualifications: Basic programming knowledge in Java, JavaScript or Python.",
+      "Target: IIT Graduate / Final-Year Student with tech/coding background.",
+      "CS degree is not necessary Location: Bengaluru ( In-Office , Whitefield) Duration: 6 Months (Immediate start) Why This Role?",
+      "You’ll sit in-office with us in Bengaluru and work 1:1 with leadership to take this from V1 to real users over the next 6 months."
+    ],
+    "cta": "Apply on the official page: https://niyo.keka.com/careers/jobdetails/100995",
+    "caption": "Hiring alert: Niyo is looking for a Product Builder Intern (Bengaluru).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Target: IIT Graduate / Final-Year Student with tech/coding background.\n- CS degree is not necessary Location: Bengaluru ( In-Office , Whitefield) Duration: 6 Months (Immediate start) Why This Role?\n- You’ll sit in-office with us in Bengaluru and work 1:1 with leadership to take this from V1 to real users over the next 6 months.\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "hashtags": [
+      "#fresherjobs",
+      "#freshershiring",
+      "#entryleveljobs",
+      "#hiringindia",
+      "#niyohiring",
+      "#bengalurujobs"
+    ]
+  },
+  {
+    "page": "/docs/jobs/techdome-technical-support-executive.html",
+    "company": "Techdome",
+    "title": "Technical Support Executive",
+    "apply_url": "https://techdome.keka.com/careers/jobdetails/174624",
+    "headline": "Technical Support Executive @ Techdome",
+    "subheadline": "Hyderabad | Internship",
+    "key_points": [
+      "Be the person who gets it running again.",
+      "Techdome is hiring a Technical Support Executive to be the first point of contact for our US clients.",
+      "Our support team is growing, and we're looking for people who enjoy solving tough problems under pressure.",
+      "Skill: SQL"
+    ],
+    "cta": "Apply on the official page: https://techdome.keka.com/careers/jobdetails/174624",
+    "caption": "Hiring alert: Techdome is looking for a Technical Support Executive (Hyderabad).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Be the person who gets it running again.\n- Techdome is hiring a Technical Support Executive to be the first point of contact for our US clients.\n- Our support team is growing, and we're looking for people who enjoy solving tough problems under pressure.\n- Skill: SQL\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "hashtags": [
+      "#fresherjobs",
+      "#freshershiring",
+      "#entryleveljobs",
+      "#hiringindia",
+      "#techdomehiring",
+      "#hyderabadjobs"
+    ]
+  },
+  {
+    "page": "/docs/jobs/jansoft-global-mobile-app-developer-ios-android-intern-ppo.html",
+    "company": "Jansoft Global",
+    "title": "Mobile App Developer (iOS & Android) Intern (PPO)",
+    "apply_url": "https://hsquare.keka.com/careers/jobdetails/173208",
+    "headline": "Mobile App Developer (iOS & Android) Intern (PPO) @ Jansoft Global",
+    "subheadline": "India | Internship",
+    "key_points": [
+      "Position: Mobile App Developer Intern with PPO Duration: 3–6 Months About the Role We are looking for enthusiastic Mobile App Developer Interns interested in developing applications for both iOS and Android platforms.",
+      "Eligibility Students or recent graduates in Computer Science, IT, or related fields.",
+      "Responsibilities Position: Mobile App Developer Intern with PPO Duration: 3–6 Months About the Role We are looking for enthusiastic Mobile App Developer Interns interested in developing applications for both iOS and Android platforms.",
+      "Skill: JavaScript",
+      "Skill: React",
+      "Skill: Git"
+    ],
+    "cta": "Apply on the official page: https://hsquare.keka.com/careers/jobdetails/173208",
+    "caption": "Hiring alert: Jansoft Global is looking for a Mobile App Developer (iOS & Android) Intern (PPO) (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Position: Mobile App Developer Intern with PPO Duration: 3–6 Months About the Role We are looking for enthusiastic Mobile App Developer Interns interested in developing applications for both iOS and Android platforms.\n- Eligibility Students or recent graduates in Computer Science, IT, or related fields.\n- Responsibilities Position: Mobile App Developer Intern with PPO Duration: 3–6 Months About the Role We are looking for enthusiastic Mobile App Developer Interns interested in developing applications for both iOS and Android platforms.\n- Skill: JavaScript\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "hashtags": [
+      "#fresherjobs",
+      "#freshershiring",
+      "#entryleveljobs",
+      "#hiringindia",
+      "#jansoftglobalhiring",
+      "#indiajobs"
+    ]
+  },
+  {
+    "page": "/docs/jobs/vonage-junior-voip-test-engineer-telecom-exp.html",
+    "company": "Vonage",
+    "title": "Junior VoIP Test Engineer (Telecom Exp)",
+    "apply_url": "https://careers.conduent.com/us/en/job/COJCONUS26766EXTERNALENUS",
+    "headline": "Junior VoIP Test Engineer (Telecom Exp) @ Vonage",
+    "subheadline": "India | Entry-level (0–2 yrs)",
+    "key_points": [
+      "Vonage is hiring for Junior VoIP Test Engineer (Telecom Exp) in Bengaluru.",
+      "This is a full-time role, asking for 1+ years of experience.",
+      "Basic understanding of IP networking; TCP/IP, UDP, NAT traversal, and firewall behavior as it relates to SIP/RTP traffic.",
       "Skill: Python",
-      "Skill: Java",
-      "Skill: JavaScript"
+      "Skill: SQL",
+      "Skill: AWS"
     ],
-    "cta": "Apply on the official page: https://academian.keka.com/careers/jobdetails/174397",
-    "caption": "Hiring alert: Academian is looking for a Trainee Software Engineer (Pune).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Role Overview: We are looking for enthusiastic freshers with foundational knowledge and basic exposure to programming, software development, databases and web technologies.\n- Collaborate with team members to understand requirements and implement solutions.\n- Required Skills & Qualifications: Basic programming knowledge in Java, JavaScript or Python.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "cta": "Apply on the official page: https://careers.conduent.com/us/en/job/COJCONUS26766EXTERNALENUS",
+    "caption": "Hiring alert: Vonage is looking for a Junior VoIP Test Engineer (Telecom Exp) (India).\n\nEligibility: Entry-level (0–2 yrs).\nCompensation: check the official posting for details.\n- Vonage is hiring for Junior VoIP Test Engineer (Telecom Exp) in Bengaluru.\n- This is a full-time role, asking for 1+ years of experience.\n- Basic understanding of IP networking; TCP/IP, UDP, NAT traversal, and firewall behavior as it relates to SIP/RTP traffic.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
     "hashtags": [
       "#fresherjobs",
       "#freshershiring",
       "#entryleveljobs",
       "#hiringindia",
-      "#academianhiring",
-      "#punejobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/academian-trainee-devops-engineer.html",
-    "company": "Academian",
-    "title": "Trainee DevOps Engineer",
-    "apply_url": "https://academian.keka.com/careers/jobdetails/174391",
-    "headline": "Trainee DevOps Engineer @ Academian",
-    "subheadline": "Pune | Internship",
-    "key_points": [
-      "Role Overview: We are looking for enthusiastic and motivated freshers to join our team as Trainee DevOps Engineers.",
-      "The ideal candidates should have foundational knowledge and basic hands-on exposure to Cloud Computing, Linux, scripting, and DevOps concepts.",
-      "Support the team in implementing DevOps best practices and automation solutions.",
-      "Skill: Python",
-      "Skill: AWS",
-      "Skill: Azure"
-    ],
-    "cta": "Apply on the official page: https://academian.keka.com/careers/jobdetails/174391",
-    "caption": "Hiring alert: Academian is looking for a Trainee DevOps Engineer (Pune).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Role Overview: We are looking for enthusiastic and motivated freshers to join our team as Trainee DevOps Engineers.\n- The ideal candidates should have foundational knowledge and basic hands-on exposure to Cloud Computing, Linux, scripting, and DevOps concepts.\n- Support the team in implementing DevOps best practices and automation solutions.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#academianhiring",
-      "#punejobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/target-apprentice-technology.html",
-    "company": "Target",
-    "title": "Apprentice – Technology",
-    "apply_url": "https://ekacare.keka.com/careers/jobdetails/126828",
-    "headline": "Apprentice – Technology @ Target",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Target is hiring for Apprentice – Technology in Bengaluru.",
-      "Apprentice - Technology About Target As a Fortune 50 company with more than 400,000 team members worldwide, Target is an iconic brand and one of America's leading retailers.",
-      "Some of the best minds from diverse backgrounds come together at Target to redefine retail in an inclusive learning environment that values people and delivers world-class outcomes."
-    ],
-    "cta": "Apply on the official page: https://ekacare.keka.com/careers/jobdetails/126828",
-    "caption": "Hiring alert: Target is looking for a Apprentice – Technology (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Target is hiring for Apprentice – Technology in Bengaluru.\n- Apprentice - Technology About Target As a Fortune 50 company with more than 400,000 team members worldwide, Target is an iconic brand and one of America's leading retailers.\n- Some of the best minds from diverse backgrounds come together at Target to redefine retail in an inclusive learning environment that values people and delivers world-class outcomes.\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#targethiring",
+      "#vonagehiring",
       "#indiajobs"
     ]
   },
   {
-    "page": "/docs/jobs/red-hat-apprentice-associate-software-engineer.html",
-    "company": "Red Hat",
-    "title": "Apprentice – Associate Software Engineer",
-    "apply_url": "https://wa.me/919930646562",
-    "headline": "Apprentice – Associate Software Engineer @ Red Hat",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "What You Will Bring: Bachelor’s degree in Computer Science, Information Technology or a related technical field from 2026 batch.",
-      "About Red Hat Red Hat is the world’s leading provider of enterprise open source software solutions, using a community-powered approach to deliver high-performing Linux, cloud, container, and Kubernetes technologies.",
-      "Spread across 40+ countries, our associates work flexibly across work environments, from in-office, to office-flex, to fully remote, depending on the requirements of their role.",
-      "Skill: Python",
-      "Skill: Docker",
-      "Skill: Kubernetes"
-    ],
-    "cta": "Apply on the official page: https://wa.me/919930646562",
-    "caption": "Hiring alert: Red Hat is looking for a Apprentice – Associate Software Engineer (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- What You Will Bring: Bachelor’s degree in Computer Science, Information Technology or a related technical field from 2026 batch.\n- About Red Hat Red Hat is the world’s leading provider of enterprise open source software solutions, using a community-powered approach to deliver high-performing Linux, cloud, container, and Kubernetes technologies.\n- Spread across 40+ countries, our associates work flexibly across work environments, from in-office, to office-flex, to fully remote, depending on the requirements of their role.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#redhathiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/motorola-solutions-sales-cloud-intern.html",
-    "company": "Motorola Solutions",
-    "title": "Sales Cloud Intern",
-    "apply_url": "https://wishtreetech.keka.com/careers/jobdetails/144977",
-    "headline": "Sales Cloud Intern @ Motorola Solutions",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Motorola Solutions is hiring for Sales Cloud Intern in Bengaluru.",
-      "Overview At Motorola Solutions, we believe that everything starts with our people.",
-      "Department Overview At Motorola Solutions, we're guided by a shared purpose - helping people be their best in the moments that matter - and we live up to our purpose every day by solving for safer.",
-      "Skill: Sales"
-    ],
-    "cta": "Apply on the official page: https://wishtreetech.keka.com/careers/jobdetails/144977",
-    "caption": "Hiring alert: Motorola Solutions is looking for a Sales Cloud Intern (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Motorola Solutions is hiring for Sales Cloud Intern in Bengaluru.\n- Overview At Motorola Solutions, we believe that everything starts with our people.\n- Department Overview At Motorola Solutions, we're guided by a shared purpose - helping people be their best in the moments that matter - and we live up to our purpose every day by solving for safer.\n- Skill: Sales\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#motorolasolutionshiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/motorola-solutions-genai-machine-learning-intern.html",
-    "company": "Motorola Solutions",
-    "title": "GenAI & Machine Learning Intern",
-    "apply_url": "https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005875356/Machine-Learning-Analyst-AMLS?source=CareerSite",
-    "headline": "GenAI & Machine Learning Intern @ Motorola Solutions",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Motorola Solutions is hiring for GenAI & Machine Learning Intern in Bengaluru.",
-      "Overview At Motorola Solutions, we believe that everything starts with our people.",
-      "We’re looking for people who bring great ideas and who make our partners’ ideas better.",
-      "Skill: Python",
-      "Skill: AWS",
-      "Skill: Azure"
-    ],
-    "cta": "Apply on the official page: https://wadhwaniai.zohorecruit.in/jobs/Careers/146520000005875356/Machine-Learning-Analyst-AMLS?source=CareerSite",
-    "caption": "Hiring alert: Motorola Solutions is looking for a GenAI & Machine Learning Intern (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Motorola Solutions is hiring for GenAI & Machine Learning Intern in Bengaluru.\n- Overview At Motorola Solutions, we believe that everything starts with our people.\n- We’re looking for people who bring great ideas and who make our partners’ ideas better.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#motorolasolutionshiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/motorola-solutions-internship-oracle-cpq-cloud.html",
-    "company": "Motorola Solutions",
-    "title": "Internship – Oracle CPQ Cloud",
-    "apply_url": "https://www.jamf.com/about/careers/jobs/?gh_jid=5803785004",
-    "headline": "Internship – Oracle CPQ Cloud @ Motorola Solutions",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Motorola Solutions is hiring for Internship – Oracle CPQ Cloud in Bengaluru.",
-      "Overview At Motorola Solutions, we believe that everything starts with our people.",
-      "We’re looking for people who bring great ideas and who make our partners’ ideas better.",
-      "Skill: Sales"
-    ],
-    "cta": "Apply on the official page: https://www.jamf.com/about/careers/jobs/?gh_jid=5803785004",
-    "caption": "Hiring alert: Motorola Solutions is looking for a Internship – Oracle CPQ Cloud (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Motorola Solutions is hiring for Internship – Oracle CPQ Cloud in Bengaluru.\n- Overview At Motorola Solutions, we believe that everything starts with our people.\n- We’re looking for people who bring great ideas and who make our partners’ ideas better.\n- Skill: Sales\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#motorolasolutionshiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/marvell-technology-physical-design-intern-master-s-degree.html",
-    "company": "Marvell Technology",
-    "title": "Physical Design Intern (Master's Degree)",
-    "apply_url": "https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000015024210/Intern-UI-UX-Designer",
-    "headline": "Physical Design Intern (Master's Degree) @ Marvell Technology",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Marvell Technology is hiring for Physical Design Intern (Master's Degree) in Bengaluru.",
-      "Your Team, Your Impact Built on decades of expertise and execution, Marvell’s custom Processor/ASIC solution offers a differentiated approach with a best-in-class portfolio of data infrastructure intellectual property (IP) and a wide array of flexible business models.",
-      "Interview Integrity Responsibilities Your Team, Your Impact Built on decades of expertise and execution, Marvell’s custom Processor/ASIC solution offers a differentiated approach with a best-in-class portfolio of data infrastructure intellectual property (IP) and a wide array of flexible business models.",
-      "Skill: Python",
-      "Skill: Networking"
-    ],
-    "cta": "Apply on the official page: https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000015024210/Intern-UI-UX-Designer",
-    "caption": "Hiring alert: Marvell Technology is looking for a Physical Design Intern (Master's Degree) (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Marvell Technology is hiring for Physical Design Intern (Master's Degree) in Bengaluru.\n- Your Team, Your Impact Built on decades of expertise and execution, Marvell’s custom Processor/ASIC solution offers a differentiated approach with a best-in-class portfolio of data infrastructure intellectual property (IP) and a wide array of flexible business models.\n- Interview Integrity Responsibilities Your Team, Your Impact Built on decades of expertise and execution, Marvell’s custom Processor/ASIC solution offers a differentiated approach with a best-in-class portfolio of data infrastructure intellectual property (IP) and a wide array of flexible business models.\n- Skill: Python\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#marvelltechnologyhiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/marvell-technology-design-verification-intern-master-s-degre.html",
-    "company": "Marvell Technology",
-    "title": "Design Verification Intern (Master's Degree)",
-    "apply_url": "https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000015024210/Intern-UI-UX-Designer",
-    "headline": "Design Verification Intern (Master's Degree) @ Marvell Technology",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "Marvell Technology is hiring for Design Verification Intern (Master's Degree) in Bengaluru.",
-      "Marvell’s products leverage state of the art communications, signal processing, and forward error correction algorithms and architectures, as well as Ethernet and OTN protocols, to bring the marketplace communications products operating at data rates of 800Gb/s and beyond, over distances ranging from 100 to several thousand kilometers.",
-      "What You Can Expect Use industry-standard design verification tools and processes such as Verilog/System Verilog, UVM and C programming to verify IP and Subsytem designs Develop simulation test environment and components such as test benches, checkers and monitors​ Run regressions, debug failures, analyze waveforms and logs, and report bugs with clear root-cause analysis.",
-      "Skill: Algorithms"
-    ],
-    "cta": "Apply on the official page: https://codestoresolutions.zohorecruit.com/jobs/Careers/589319000015024210/Intern-UI-UX-Designer",
-    "caption": "Hiring alert: Marvell Technology is looking for a Design Verification Intern (Master's Degree) (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- Marvell Technology is hiring for Design Verification Intern (Master's Degree) in Bengaluru.\n- Marvell’s products leverage state of the art communications, signal processing, and forward error correction algorithms and architectures, as well as Ethernet and OTN protocols, to bring the marketplace communications products operating at data rates of 800Gb/s and beyond, over distances ranging from 100 to several thousand kilometers.\n- What You Can Expect Use industry-standard design verification tools and processes such as Verilog/System Verilog, UVM and C programming to verify IP and Subsytem designs Develop simulation test environment and components such as test benches, checkers and monitors​ Run regressions, debug failures, analyze waveforms and logs, and report bugs with clear root-cause analysis.\n- Skill: Algorithms\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#marvelltechnologyhiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/phonepe-product-design-intern.html",
-    "company": "PhonePe",
-    "title": "Product Design Intern",
-    "apply_url": "https://apply.workable.com/innovaccer-analytics/j/05306D3DE2/apply/",
-    "headline": "Product Design Intern @ PhonePe",
-    "subheadline": "India | Internship",
-    "key_points": [
-      "PhonePe is hiring for Product Design Intern in Bengaluru.",
-      "About the Role We are looking for curious, empathetic, and detail-oriented Product Design Interns with a strong foundation in user experience and interface design principles, and an interest in solving complex real-world problems at scale.",
-      "Research & Benchmarking: Conduct competitive benchmarking, qualitative research, and usability testing under senior guidance to validate design hypotheses and iterate based on user insights.",
-      "Skill: Figma"
-    ],
-    "cta": "Apply on the official page: https://apply.workable.com/innovaccer-analytics/j/05306D3DE2/apply/",
-    "caption": "Hiring alert: PhonePe is looking for a Product Design Intern (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- PhonePe is hiring for Product Design Intern in Bengaluru.\n- About the Role We are looking for curious, empathetic, and detail-oriented Product Design Interns with a strong foundation in user experience and interface design principles, and an interest in solving complex real-world problems at scale.\n- Research & Benchmarking: Conduct competitive benchmarking, qualitative research, and usability testing under senior guidance to validate design hypotheses and iterate based on user insights.\n- Skill: Figma\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
-    "hashtags": [
-      "#fresherjobs",
-      "#freshershiring",
-      "#entryleveljobs",
-      "#hiringindia",
-      "#phonepehiring",
-      "#indiajobs"
-    ]
-  },
-  {
-    "page": "/docs/jobs/veradigm-associate-technical-support-consultant.html",
-    "company": "Veradigm",
-    "title": "Associate Technical Support Consultant",
-    "apply_url": "https://feetport.zohorecruit.in/jobs/Careers/68029000002895011/Technical-Support-Intern",
-    "headline": "Associate Technical Support Consultant @ Veradigm",
+    "page": "/docs/jobs/full-creative-jr-system-engineer.html",
+    "company": "Full Creative",
+    "title": "Jr System Engineer",
+    "apply_url": "https://intangles.keka.com/careers/jobdetails/170689",
+    "headline": "Jr System Engineer @ Full Creative",
     "subheadline": "India | Internship",
     "key_points": [
       "This is a full-time role, asking for 0–2 years of experience.",
-      "Skill: SQL",
-      "Skill: Data Analysis"
+      "Must have Knowledge of computer hardware, operating systems, and networking.",
+      "Should be willing to work in the night shift.",
+      "Skill: Operating Systems",
+      "Skill: Networking"
     ],
-    "cta": "Apply on the official page: https://feetport.zohorecruit.in/jobs/Careers/68029000002895011/Technical-Support-Intern",
-    "caption": "Hiring alert: Veradigm is looking for a Associate Technical Support Consultant (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- This is a full-time role, asking for 0–2 years of experience.\n- Skill: SQL\n- Skill: Data Analysis\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "cta": "Apply on the official page: https://intangles.keka.com/careers/jobdetails/170689",
+    "caption": "Hiring alert: Full Creative is looking for a Jr System Engineer (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- This is a full-time role, asking for 0–2 years of experience.\n- Must have Knowledge of computer hardware, operating systems, and networking.\n- Should be willing to work in the night shift.\n- Skill: Operating Systems\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
     "hashtags": [
       "#fresherjobs",
       "#freshershiring",
       "#entryleveljobs",
       "#hiringindia",
-      "#veradigmhiring",
+      "#fullcreativehiring",
       "#indiajobs"
     ]
   },
   {
-    "page": "/docs/jobs/global-payments-associate-technical-support-analyst.html",
-    "company": "Global Payments",
-    "title": "Associate Technical Support Analyst",
-    "apply_url": "https://feetport.zohorecruit.in/jobs/Careers/68029000002895011/Technical-Support-Intern",
-    "headline": "Associate Technical Support Analyst @ Global Payments",
-    "subheadline": "India | Internship",
+    "page": "/docs/jobs/apna-full-stack-software-developer.html",
+    "company": "Apna",
+    "title": "Full Stack Software Developer",
+    "apply_url": "https://dashtech.keka.com/careers/jobdetails/100630",
+    "headline": "Full Stack Software Developer @ Apna",
+    "subheadline": "India | Entry-level (0–2 yrs)",
     "key_points": [
-      "The posting does not state years of experience.",
-      "We’re looking for an Associate Technical Support Analyst to join our ever-evolving Support team and help shape the future of global commerce.",
-      "Support workplace technology requirements for business-critical activities, including leadership meetings, townhalls, training sessions, and other on-demand operational events."
+      "Apna is hiring for Full Stack Software Developer in Bengaluru.",
+      "This is a full-time role, asking for 0–2 years of experience.",
+      "We are looking for a passionate Full Stack Software Developer with experience in building scalable web applications.",
+      "Skill: JavaScript",
+      "Skill: SQL",
+      "Skill: MongoDB"
     ],
-    "cta": "Apply on the official page: https://feetport.zohorecruit.in/jobs/Careers/68029000002895011/Technical-Support-Intern",
-    "caption": "Hiring alert: Global Payments is looking for a Associate Technical Support Analyst (India).\n\nEligibility: Internship.\nCompensation: check the official posting for details.\n- The posting does not state years of experience.\n- We’re looking for an Associate Technical Support Analyst to join our ever-evolving Support team and help shape the future of global commerce.\n- Support workplace technology requirements for business-critical activities, including leadership meetings, townhalls, training sessions, and other on-demand operational events.\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
+    "cta": "Apply on the official page: https://dashtech.keka.com/careers/jobdetails/100630",
+    "caption": "Hiring alert: Apna is looking for a Full Stack Software Developer (India).\n\nEligibility: Entry-level (0–2 yrs).\nCompensation: check the official posting for details.\n- Apna is hiring for Full Stack Software Developer in Bengaluru.\n- This is a full-time role, asking for 0–2 years of experience.\n- We are looking for a passionate Full Stack Software Developer with experience in building scalable web applications.\n- Skill: JavaScript\n\nApply via the official link in bio.\n\nFollow for daily verified fresher openings across India.",
     "hashtags": [
       "#fresherjobs",
       "#freshershiring",
       "#entryleveljobs",
       "#hiringindia",
-      "#globalpaymentshiring",
+      "#apnahiring",
       "#indiajobs"
     ]
   }
