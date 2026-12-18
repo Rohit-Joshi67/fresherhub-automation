@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-18T07:54:56.515Z",
-  "totalJobs": 262,
-  "publishedCount": 262,
-  "quarantinedCount": 416,
-  "reviewCount": 416,
-  "privateCount": 262,
+  "updatedAt": "2026-12-18T18:43:16.783Z",
+  "totalJobs": 269,
+  "publishedCount": 269,
+  "quarantinedCount": 397,
+  "reviewCount": 397,
+  "privateCount": 269,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -575,7 +575,7 @@
       "source": "ashby-posthog",
       "name": "PostHog",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "ashby-prefect",
@@ -593,7 +593,7 @@
       "source": "ashby-ramp",
       "name": "Ramp",
       "kind": "ashby",
-      "fetched": 16
+      "fetched": 12
     },
     {
       "source": "ashby-rasa",
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-adyen",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 28
+      "fetched": 27
     },
     {
       "source": "gh-affle",
@@ -941,7 +941,7 @@
       "source": "gh-branch",
       "name": "Branch",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-braze",
@@ -1097,7 +1097,7 @@
       "source": "gh-dropbox",
       "name": "Dropbox",
       "kind": "greenhouse",
-      "fetched": 10
+      "fetched": 9
     },
     {
       "source": "gh-druva",
@@ -1151,7 +1151,7 @@
       "source": "gh-five9",
       "name": "Five9",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 5
     },
     {
       "source": "gh-fivetran",
@@ -1704,7 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 17
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1716,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-iocl",
@@ -1881,7 +1880,7 @@
       "source": "keka-finacplus",
       "name": "FinacPlus",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "keka-fynd",
@@ -2331,7 +2330,7 @@
       "source": "lever-fampay",
       "name": "FamPay",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 4
     },
     {
       "source": "lever-fi",
@@ -2433,7 +2432,7 @@
       "source": "lever-linkedin",
       "name": "LinkedIn",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 3
     },
     {
       "source": "lever-lyrebirdstudio",
@@ -2535,7 +2534,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 28
+      "fetched": 29
     },
     {
       "source": "lever-pigment",
@@ -2763,10 +2762,9 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "SBI",
-    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 6,
+  "prunedPages": 12,
   "status": "healthy"
 }
