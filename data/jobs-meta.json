@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-19T18:12:12.081Z",
-  "totalJobs": 258,
-  "publishedCount": 258,
-  "quarantinedCount": 414,
-  "reviewCount": 414,
-  "privateCount": 258,
+  "updatedAt": "2026-12-20T07:46:45.778Z",
+  "totalJobs": 253,
+  "publishedCount": 253,
+  "quarantinedCount": 390,
+  "reviewCount": 390,
+  "privateCount": 253,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -2535,7 +2534,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 29
+      "fetched": 0
     },
     {
       "source": "lever-pigment",
@@ -2763,10 +2762,9 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "SBI",
-    "UPSC",
-    "C-DAC"
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 12,
+  "prunedPages": 8,
   "status": "healthy"
 }
