@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-20T18:14:02.685Z",
-  "totalJobs": 261,
-  "publishedCount": 261,
-  "quarantinedCount": 419,
-  "reviewCount": 419,
-  "privateCount": 261,
+  "updatedAt": "2026-12-21T08:36:24.753Z",
+  "totalJobs": 264,
+  "publishedCount": 264,
+  "quarantinedCount": 423,
+  "reviewCount": 423,
+  "privateCount": 264,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -305,7 +305,7 @@
       "source": "ashby-harvey",
       "name": "Harvey",
       "kind": "ashby",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "ashby-hex",
@@ -1001,7 +1001,7 @@
       "source": "gh-cloudsek",
       "name": "CloudSEK",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 8
     },
     {
       "source": "gh-cockroachlabs",
@@ -1157,7 +1157,7 @@
       "source": "gh-fivetran",
       "name": "Fivetran",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "gh-gemini",
@@ -1217,7 +1217,7 @@
       "source": "gh-highradius",
       "name": "HighRadius",
       "kind": "greenhouse",
-      "fetched": 11
+      "fetched": 10
     },
     {
       "source": "gh-honeycomb",
@@ -1697,14 +1697,14 @@
       "source": "govt-bpcl",
       "name": "BPCL",
       "kind": "govt",
-      "fetched": 19
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 17
     },
     {
       "source": "govt-hpcl",
@@ -1716,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 7
     },
     {
       "source": "govt-iocl",
@@ -1905,7 +1904,7 @@
       "source": "keka-idreamcareer",
       "name": "iDreamCareer",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-impactanalytics",
@@ -2061,7 +2060,7 @@
       "source": "keka-signzy",
       "name": "Signzy",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "keka-sisinty",
@@ -2175,7 +2174,7 @@
       "source": "keka-zaggle",
       "name": "Zaggle",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "keka-zocket",
@@ -2259,7 +2258,7 @@
       "source": "lever-bluecatnetworks",
       "name": "BlueCat Networks",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-bluelightconsulting",
@@ -2451,7 +2450,7 @@
       "source": "lever-meesho",
       "name": "Meesho",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "lever-mindtickle",
@@ -2535,7 +2534,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 29
+      "fetched": 30
     },
     {
       "source": "lever-pigment",
@@ -2761,12 +2760,11 @@
     }
   ],
   "sitesSkippedByRobots": [
-    "C-DAC",
+    "BPCL",
     "SBI",
-    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 17,
+  "prunedPages": 3,
   "status": "healthy"
 }
