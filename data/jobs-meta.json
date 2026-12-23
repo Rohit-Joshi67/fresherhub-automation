@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T08:31:49.818Z",
-  "totalJobs": 264,
-  "publishedCount": 264,
-  "quarantinedCount": 404,
-  "reviewCount": 404,
-  "privateCount": 264,
+  "updatedAt": "2026-12-23T19:53:46.137Z",
+  "totalJobs": 251,
+  "publishedCount": 251,
+  "quarantinedCount": 419,
+  "reviewCount": 419,
+  "privateCount": 251,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -305,7 +305,7 @@
       "source": "ashby-harvey",
       "name": "Harvey",
       "kind": "ashby",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "ashby-hex",
@@ -731,7 +731,7 @@
       "source": "ashby-supabase",
       "name": "Supabase",
       "kind": "ashby",
-      "fetched": 26
+      "fetched": 25
     },
     {
       "source": "ashby-synctera",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 28
+      "fetched": 26
     },
     {
       "source": "gh-affle",
@@ -1445,7 +1445,7 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-reddit",
@@ -1716,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 14
     },
     {
       "source": "govt-iocl",
@@ -1761,7 +1760,7 @@
       "source": "hiredoor",
       "name": "HireDoor",
       "kind": "hiredoor",
-      "fetched": 31
+      "fetched": 26
     },
     {
       "source": "keka-10decoders",
@@ -1773,7 +1772,7 @@
       "source": "keka-academian",
       "name": "Academian",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "keka-acsii",
@@ -2499,7 +2498,7 @@
       "source": "lever-neuron7",
       "name": "Neuron7.ai",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "lever-octoenergy",
@@ -2763,10 +2762,9 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "SBI",
-    "IBPS",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 0,
+  "prunedPages": 8,
   "status": "healthy"
 }
