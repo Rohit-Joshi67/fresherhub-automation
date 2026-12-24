@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-23T19:53:46.137Z",
-  "totalJobs": 251,
-  "publishedCount": 251,
-  "quarantinedCount": 419,
-  "reviewCount": 419,
-  "privateCount": 251,
+  "updatedAt": "2026-12-24T08:30:13.592Z",
+  "totalJobs": 161,
+  "publishedCount": 161,
+  "quarantinedCount": 351,
+  "reviewCount": 351,
+  "privateCount": 161,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-adyen",
@@ -1043,7 +1043,7 @@
       "source": "gh-customerio",
       "name": "Customer.io",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-dashlane",
@@ -1349,7 +1349,7 @@
       "source": "gh-newrelic",
       "name": "New Relic",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-nextdoor",
@@ -1704,7 +1704,8 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 17
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1716,7 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 14
+      "fetched": 0
     },
     {
       "source": "govt-iocl",
@@ -1746,8 +1747,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -1760,25 +1760,25 @@
       "source": "hiredoor",
       "name": "HireDoor",
       "kind": "hiredoor",
-      "fetched": 26
+      "fetched": 31
     },
     {
       "source": "keka-10decoders",
       "name": "10Decoders",
       "kind": "keka",
-      "fetched": 11
+      "fetched": 0
     },
     {
       "source": "keka-academian",
       "name": "Academian",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-acsii",
       "name": "ACS International India",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-akaike",
@@ -1790,19 +1790,19 @@
       "source": "keka-athenainfonomics",
       "name": "Athena Infonomics",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-avengers",
       "name": "Avengers",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-beyondkey",
       "name": "Beyond Key",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-beyondroot",
@@ -1814,13 +1814,13 @@
       "source": "keka-brandstory",
       "name": "BrandStory",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 0
     },
     {
       "source": "keka-clickpost",
       "name": "ClickPost",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-cloudesign",
@@ -1832,7 +1832,7 @@
       "source": "keka-cloudkaptan",
       "name": "CloudKaptan",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-codewinglet",
@@ -1856,7 +1856,7 @@
       "source": "keka-deccanaiauto",
       "name": "Deccan AI",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-enablistar",
@@ -1868,31 +1868,31 @@
       "source": "keka-entropik",
       "name": "Entropik",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-everestims",
       "name": "EverestIMS Technologies",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-finacplus",
       "name": "FinacPlus",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-fynd",
       "name": "Fynd",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 0
     },
     {
       "source": "keka-gameberry",
       "name": "Gameberry Labs",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 0
     },
     {
       "source": "keka-grow",
@@ -1934,7 +1934,7 @@
       "source": "keka-irsl",
       "name": "IRIS RegTech Solutions",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-kapturecrm",
@@ -1946,13 +1946,13 @@
       "source": "keka-kinsfolk",
       "name": "Kinsfolk",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-lambdatest",
       "name": "LambdaTest",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-logicwind",
@@ -1976,13 +1976,13 @@
       "source": "keka-minfy",
       "name": "Minfy",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-niyo",
       "name": "Niyo",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-occamsadvisory",
@@ -2030,37 +2030,37 @@
       "source": "keka-qodoro",
       "name": "Qodoro",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0
     },
     {
       "source": "keka-qualminds",
       "name": "QualMinds",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 0
     },
     {
       "source": "keka-queuebuster",
       "name": "QueueBuster",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-rigi",
       "name": "Rigi",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-saneforce",
       "name": "SANeForce",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-signzy",
       "name": "Signzy",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-sisinty",
@@ -2072,7 +2072,7 @@
       "source": "keka-softlinkglobal",
       "name": "Softlink Global",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-spyneai",
@@ -2084,25 +2084,25 @@
       "source": "keka-supplychainhub",
       "name": "SupplyChainHub",
       "kind": "keka",
-      "fetched": 6
+      "fetched": 0
     },
     {
       "source": "keka-surveysparrow",
       "name": "SurveySparrow",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0
     },
     {
       "source": "keka-talakunchi",
       "name": "Talakunchi",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-tarento",
       "name": "Tarento",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "keka-techblocks",
@@ -2114,13 +2114,13 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0
     },
     {
       "source": "keka-tekmindz",
       "name": "TekMindz",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-thoughtfocus",
@@ -2132,7 +2132,7 @@
       "source": "keka-toddle",
       "name": "Toddle",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0
     },
     {
       "source": "keka-truagency",
@@ -2144,7 +2144,7 @@
       "source": "keka-valorem",
       "name": "FloBiz",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-voidsolutions",
@@ -2156,25 +2156,25 @@
       "source": "keka-vyaparapp",
       "name": "Vyapar",
       "kind": "keka",
-      "fetched": 14
+      "fetched": 0
     },
     {
       "source": "keka-wingify",
       "name": "Wingify",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 0
     },
     {
       "source": "keka-wohlig",
       "name": "Wohlig",
       "kind": "keka",
-      "fetched": 6
+      "fetched": 0
     },
     {
       "source": "keka-zaggle",
       "name": "Zaggle",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "keka-zocket",
@@ -2186,7 +2186,7 @@
       "source": "keka-zono",
       "name": "Zono",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 0
     },
     {
       "source": "lever-15five",
@@ -2498,7 +2498,7 @@
       "source": "lever-neuron7",
       "name": "Neuron7.ai",
       "kind": "lever",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "lever-octoenergy",
@@ -2720,7 +2720,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 15
+      "fetched": 16
     },
     {
       "source": "lever-workwave",
@@ -2761,10 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
+    "C-DAC",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 8,
+  "prunedPages": 0,
   "status": "healthy"
 }
