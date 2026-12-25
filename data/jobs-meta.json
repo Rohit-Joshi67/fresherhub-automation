@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T08:46:16.905Z",
-  "totalJobs": 252,
-  "publishedCount": 252,
-  "quarantinedCount": 384,
-  "reviewCount": 384,
-  "privateCount": 252,
+  "updatedAt": "2026-12-25T19:40:11.431Z",
+  "totalJobs": 256,
+  "publishedCount": 256,
+  "quarantinedCount": 392,
+  "reviewCount": 392,
+  "privateCount": 256,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1717,8 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 13
     },
     {
       "source": "govt-iocl",
@@ -1748,7 +1746,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2133,7 +2132,7 @@
       "source": "keka-toddle",
       "name": "Toddle",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "keka-truagency",
@@ -2762,11 +2761,10 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "IBPS",
-    "UPSC",
-    "C-DAC"
+    "SBI",
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 29,
+  "prunedPages": 21,
   "status": "healthy"
 }
