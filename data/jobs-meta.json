@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-24T19:52:52.204Z",
+  "updatedAt": "2026-12-25T08:46:16.905Z",
   "totalJobs": 252,
   "publishedCount": 252,
-  "quarantinedCount": 414,
-  "reviewCount": 414,
+  "quarantinedCount": 384,
+  "reviewCount": 384,
   "privateCount": 252,
   "govtCount": 0,
   "sourceCounts": [
@@ -1704,7 +1704,8 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 17
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1716,7 +1717,8 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 13
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-iocl",
@@ -2760,9 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "UPSC"
+    "IBPS",
+    "UPSC",
+    "C-DAC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 33,
+  "prunedPages": 29,
   "status": "healthy"
 }
