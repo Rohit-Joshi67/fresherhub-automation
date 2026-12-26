@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T08:22:42.681Z",
-  "totalJobs": 260,
-  "publishedCount": 260,
-  "quarantinedCount": 388,
-  "reviewCount": 388,
-  "privateCount": 260,
+  "updatedAt": "2026-12-26T18:42:47.158Z",
+  "totalJobs": 257,
+  "publishedCount": 257,
+  "quarantinedCount": 387,
+  "reviewCount": 387,
+  "privateCount": 257,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1747,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2732,7 +2733,7 @@
       "source": "lever-xsolla",
       "name": "Xsolla",
       "kind": "lever",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "lever-yuno",
@@ -2762,9 +2763,10 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "C-DAC",
+    "SBI",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 37,
+  "prunedPages": 3,
   "status": "healthy"
 }
