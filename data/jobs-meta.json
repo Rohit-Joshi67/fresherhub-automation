@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T08:29:40.644Z",
-  "totalJobs": 219,
-  "publishedCount": 219,
-  "quarantinedCount": 378,
-  "reviewCount": 378,
-  "privateCount": 219,
+  "updatedAt": "2026-12-27T18:46:42.149Z",
+  "totalJobs": 254,
+  "publishedCount": 254,
+  "quarantinedCount": 384,
+  "reviewCount": 384,
+  "privateCount": 254,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1445,7 +1445,7 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-reddit",
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-hpcl",
@@ -1717,7 +1716,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 13
+      "fetched": 0
     },
     {
       "source": "govt-iocl",
@@ -1747,8 +1746,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -1773,15 +1771,13 @@
       "source": "keka-academian",
       "name": "Academian",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 1
     },
     {
       "source": "keka-acsii",
       "name": "ACS International India",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-akaike",
@@ -1793,8 +1789,7 @@
       "source": "keka-athenainfonomics",
       "name": "Athena Infonomics",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-avengers",
@@ -1824,8 +1819,7 @@
       "source": "keka-clickpost",
       "name": "ClickPost",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-cloudesign",
@@ -1849,8 +1843,7 @@
       "source": "keka-conneqtiongroup",
       "name": "Conneqtion Group",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-dayalgroup",
@@ -1886,8 +1879,7 @@
       "source": "keka-finacplus",
       "name": "FinacPlus",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 4
     },
     {
       "source": "keka-fynd",
@@ -1911,8 +1903,7 @@
       "source": "keka-idreamcareer",
       "name": "iDreamCareer",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-impactanalytics",
@@ -1930,8 +1921,7 @@
       "source": "keka-inito",
       "name": "Inito",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-intentwise",
@@ -1949,8 +1939,7 @@
       "source": "keka-kapturecrm",
       "name": "Kapture CX",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 1
     },
     {
       "source": "keka-kinsfolk",
@@ -1986,8 +1975,7 @@
       "source": "keka-minfy",
       "name": "Minfy",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-niyo",
@@ -2029,8 +2017,7 @@
       "source": "keka-prismforce",
       "name": "Prismforce",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-proclinkconsulting",
@@ -2042,8 +2029,7 @@
       "source": "keka-qodoro",
       "name": "Qodoro",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 5
     },
     {
       "source": "keka-qualminds",
@@ -2055,15 +2041,13 @@
       "source": "keka-queuebuster",
       "name": "QueueBuster",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-rigi",
       "name": "Rigi",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 1
     },
     {
       "source": "keka-saneforce",
@@ -2081,8 +2065,7 @@
       "source": "keka-sisinty",
       "name": "GrowthSchool",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-softlinkglobal",
@@ -2094,15 +2077,13 @@
       "source": "keka-spyneai",
       "name": "Spyne",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-supplychainhub",
       "name": "SupplyChainHub",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 6
     },
     {
       "source": "keka-surveysparrow",
@@ -2114,8 +2095,7 @@
       "source": "keka-talakunchi",
       "name": "Talakunchi",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 2
     },
     {
       "source": "keka-tarento",
@@ -2133,15 +2113,13 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 9
     },
     {
       "source": "keka-tekmindz",
       "name": "TekMindz",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 1
     },
     {
       "source": "keka-thoughtfocus",
@@ -2177,8 +2155,7 @@
       "source": "keka-vyaparapp",
       "name": "Vyapar",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 14
     },
     {
       "source": "keka-wingify",
@@ -2190,15 +2167,13 @@
       "source": "keka-wohlig",
       "name": "Wohlig",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "keka-zaggle",
       "name": "Zaggle",
       "kind": "keka",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 1
     },
     {
       "source": "keka-zocket",
@@ -2784,35 +2759,10 @@
     }
   ],
   "sitesSkippedByRobots": [
-    "Minfy",
-    "Zaggle",
-    "Inito",
-    "Academian",
-    "ACS International India",
-    "Athena Infonomics",
-    "ClickPost",
-    "Conneqtion Group",
-    "FinacPlus",
-    "iDreamCareer",
-    "Kapture CX",
-    "Prismforce",
-    "Qodoro",
-    "QueueBuster",
-    "Rigi",
-    "GrowthSchool",
-    "Spyne",
-    "SupplyChainHub",
     "BPCL",
-    "Talakunchi",
-    "C-DAC",
-    "Techdome",
-    "SBI",
-    "TekMindz",
-    "UPSC",
-    "Vyapar",
-    "Wohlig"
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 22,
+  "prunedPages": 26,
   "status": "healthy"
 }
