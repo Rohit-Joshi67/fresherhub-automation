@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-26T18:42:47.158Z",
-  "totalJobs": 257,
-  "publishedCount": 257,
-  "quarantinedCount": 387,
-  "reviewCount": 387,
-  "privateCount": 257,
+  "updatedAt": "2026-12-27T08:29:40.644Z",
+  "totalJobs": 219,
+  "publishedCount": 219,
+  "quarantinedCount": 378,
+  "reviewCount": 378,
+  "privateCount": 219,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1773,13 +1773,15 @@
       "source": "keka-academian",
       "name": "Academian",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-acsii",
       "name": "ACS International India",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-akaike",
@@ -1791,7 +1793,8 @@
       "source": "keka-athenainfonomics",
       "name": "Athena Infonomics",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-avengers",
@@ -1821,7 +1824,8 @@
       "source": "keka-clickpost",
       "name": "ClickPost",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-cloudesign",
@@ -1845,7 +1849,8 @@
       "source": "keka-conneqtiongroup",
       "name": "Conneqtion Group",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-dayalgroup",
@@ -1881,7 +1886,8 @@
       "source": "keka-finacplus",
       "name": "FinacPlus",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-fynd",
@@ -1905,7 +1911,8 @@
       "source": "keka-idreamcareer",
       "name": "iDreamCareer",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-impactanalytics",
@@ -1923,7 +1930,8 @@
       "source": "keka-inito",
       "name": "Inito",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-intentwise",
@@ -1941,7 +1949,8 @@
       "source": "keka-kapturecrm",
       "name": "Kapture CX",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-kinsfolk",
@@ -1977,7 +1986,8 @@
       "source": "keka-minfy",
       "name": "Minfy",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-niyo",
@@ -2019,7 +2029,8 @@
       "source": "keka-prismforce",
       "name": "Prismforce",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-proclinkconsulting",
@@ -2031,7 +2042,8 @@
       "source": "keka-qodoro",
       "name": "Qodoro",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-qualminds",
@@ -2043,13 +2055,15 @@
       "source": "keka-queuebuster",
       "name": "QueueBuster",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-rigi",
       "name": "Rigi",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-saneforce",
@@ -2067,7 +2081,8 @@
       "source": "keka-sisinty",
       "name": "GrowthSchool",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-softlinkglobal",
@@ -2079,13 +2094,15 @@
       "source": "keka-spyneai",
       "name": "Spyne",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-supplychainhub",
       "name": "SupplyChainHub",
       "kind": "keka",
-      "fetched": 6
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-surveysparrow",
@@ -2097,7 +2114,8 @@
       "source": "keka-talakunchi",
       "name": "Talakunchi",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-tarento",
@@ -2115,13 +2133,15 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-tekmindz",
       "name": "TekMindz",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-thoughtfocus",
@@ -2157,7 +2177,8 @@
       "source": "keka-vyaparapp",
       "name": "Vyapar",
       "kind": "keka",
-      "fetched": 14
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-wingify",
@@ -2169,13 +2190,15 @@
       "source": "keka-wohlig",
       "name": "Wohlig",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-zaggle",
       "name": "Zaggle",
       "kind": "keka",
-      "fetched": 1
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "keka-zocket",
@@ -2733,7 +2756,7 @@
       "source": "lever-xsolla",
       "name": "Xsolla",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 4
     },
     {
       "source": "lever-yuno",
@@ -2761,12 +2784,35 @@
     }
   ],
   "sitesSkippedByRobots": [
+    "Minfy",
+    "Zaggle",
+    "Inito",
+    "Academian",
+    "ACS International India",
+    "Athena Infonomics",
+    "ClickPost",
+    "Conneqtion Group",
+    "FinacPlus",
+    "iDreamCareer",
+    "Kapture CX",
+    "Prismforce",
+    "Qodoro",
+    "QueueBuster",
+    "Rigi",
+    "GrowthSchool",
+    "Spyne",
+    "SupplyChainHub",
     "BPCL",
+    "Talakunchi",
     "C-DAC",
+    "Techdome",
     "SBI",
-    "UPSC"
+    "TekMindz",
+    "UPSC",
+    "Vyapar",
+    "Wohlig"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 3,
+  "prunedPages": 22,
   "status": "healthy"
 }
