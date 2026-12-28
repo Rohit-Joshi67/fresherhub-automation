@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-27T18:46:42.149Z",
-  "totalJobs": 254,
-  "publishedCount": 254,
-  "quarantinedCount": 384,
-  "reviewCount": 384,
-  "privateCount": 254,
+  "updatedAt": "2026-12-28T09:31:53.265Z",
+  "totalJobs": 248,
+  "publishedCount": 248,
+  "quarantinedCount": 387,
+  "reviewCount": 387,
+  "privateCount": 248,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-adyen",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 25
+      "fetched": 23
     },
     {
       "source": "gh-affle",
@@ -1349,7 +1349,7 @@
       "source": "gh-newrelic",
       "name": "New Relic",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-nextdoor",
@@ -1445,7 +1445,7 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-reddit",
@@ -1704,7 +1704,8 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-hpcl",
@@ -1716,7 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 13
     },
     {
       "source": "govt-iocl",
@@ -1746,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -1831,7 +1833,7 @@
       "source": "keka-cloudkaptan",
       "name": "CloudKaptan",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 2
     },
     {
       "source": "keka-codewinglet",
@@ -2089,7 +2091,7 @@
       "source": "keka-surveysparrow",
       "name": "SurveySparrow",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 0
     },
     {
       "source": "keka-talakunchi",
@@ -2131,7 +2133,7 @@
       "source": "keka-toddle",
       "name": "Toddle",
       "kind": "keka",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "keka-truagency",
@@ -2185,7 +2187,7 @@
       "source": "keka-zono",
       "name": "Zono",
       "kind": "keka",
-      "fetched": 3
+      "fetched": 0
     },
     {
       "source": "lever-15five",
@@ -2760,9 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
+    "SBI",
+    "C-DAC",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 26,
+  "prunedPages": 47,
   "status": "healthy"
 }
