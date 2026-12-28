@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-28T09:31:53.265Z",
-  "totalJobs": 248,
-  "publishedCount": 248,
-  "quarantinedCount": 387,
-  "reviewCount": 387,
-  "privateCount": 248,
+  "updatedAt": "2026-12-28T23:43:12.238Z",
+  "totalJobs": 259,
+  "publishedCount": 259,
+  "quarantinedCount": 406,
+  "reviewCount": 406,
+  "privateCount": 259,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "ashby-astronomer",
@@ -665,7 +665,7 @@
       "source": "ashby-sarvam",
       "name": "Sarvam AI",
       "kind": "ashby",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "ashby-semgrep",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 23
+      "fetched": 21
     },
     {
       "source": "gh-affle",
@@ -1097,7 +1097,7 @@
       "source": "gh-dropbox",
       "name": "Dropbox",
       "kind": "greenhouse",
-      "fetched": 7
+      "fetched": 8
     },
     {
       "source": "gh-druva",
@@ -1685,13 +1685,13 @@
       "source": "gh-zoominfo",
       "name": "ZoomInfo",
       "kind": "greenhouse",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "gh-zscaler",
       "name": "Zscaler",
       "kind": "greenhouse",
-      "fetched": 10
+      "fetched": 9
     },
     {
       "source": "govt-bpcl",
@@ -1704,8 +1704,7 @@
       "source": "govt-cdac",
       "name": "C-DAC",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 18
     },
     {
       "source": "govt-hpcl",
@@ -1747,8 +1746,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -1983,7 +1981,7 @@
       "source": "keka-niyo",
       "name": "Niyo",
       "kind": "keka",
-      "fetched": 5
+      "fetched": 4
     },
     {
       "source": "keka-occamsadvisory",
@@ -2091,7 +2089,7 @@
       "source": "keka-surveysparrow",
       "name": "SurveySparrow",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 5
     },
     {
       "source": "keka-talakunchi",
@@ -2133,7 +2131,7 @@
       "source": "keka-toddle",
       "name": "Toddle",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 4
     },
     {
       "source": "keka-truagency",
@@ -2187,7 +2185,7 @@
       "source": "keka-zono",
       "name": "Zono",
       "kind": "keka",
-      "fetched": 0
+      "fetched": 3
     },
     {
       "source": "lever-15five",
@@ -2649,7 +2647,7 @@
       "source": "lever-swile",
       "name": "Swile",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-teikametrics",
@@ -2685,7 +2683,7 @@
       "source": "lever-ttecdigital",
       "name": "TTEC Digital",
       "kind": "lever",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "lever-turgonai",
@@ -2762,11 +2760,9 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
-    "C-DAC",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 47,
+  "prunedPages": 23,
   "status": "healthy"
 }
