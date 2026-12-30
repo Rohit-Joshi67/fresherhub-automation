@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-29T21:07:58.145Z",
-  "totalJobs": 252,
-  "publishedCount": 252,
-  "quarantinedCount": 388,
-  "reviewCount": 388,
-  "privateCount": 252,
+  "updatedAt": "2026-12-30T09:07:20.897Z",
+  "totalJobs": 231,
+  "publishedCount": 231,
+  "quarantinedCount": 372,
+  "reviewCount": 372,
+  "privateCount": 231,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "gh-adyen",
@@ -1535,7 +1535,7 @@
       "source": "gh-solutions",
       "name": "Cadence",
       "kind": "greenhouse",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "gh-sovrn",
@@ -1697,7 +1697,8 @@
       "source": "govt-bpcl",
       "name": "BPCL",
       "kind": "govt",
-      "fetched": 19
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-cdac",
@@ -1746,8 +1747,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -1760,7 +1760,7 @@
       "source": "hiredoor",
       "name": "HireDoor",
       "kind": "hiredoor",
-      "fetched": 23
+      "fetched": 30
     },
     {
       "source": "keka-10decoders",
@@ -1916,7 +1916,7 @@
       "source": "keka-impronics",
       "name": "Impronics",
       "kind": "keka",
-      "fetched": 19
+      "fetched": 20
     },
     {
       "source": "keka-inito",
@@ -1976,7 +1976,7 @@
       "source": "keka-minfy",
       "name": "Minfy",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "keka-niyo",
@@ -2114,7 +2114,7 @@
       "source": "keka-techdome",
       "name": "Techdome",
       "kind": "keka",
-      "fetched": 8
+      "fetched": 7
     },
     {
       "source": "keka-tekmindz",
@@ -2534,7 +2534,7 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 28
+      "fetched": 0
     },
     {
       "source": "lever-pigment",
@@ -2732,7 +2732,7 @@
       "source": "lever-xsolla",
       "name": "Xsolla",
       "kind": "lever",
-      "fetched": 4
+      "fetched": 0
     },
     {
       "source": "lever-yuno",
@@ -2750,7 +2750,7 @@
       "source": "lever-zeta",
       "name": "Zeta",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 6
     },
     {
       "source": "lever-zoox",
@@ -2760,11 +2760,11 @@
     }
   ],
   "sitesSkippedByRobots": [
+    "BPCL",
     "C-DAC",
-    "SBI",
     "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 33,
+  "prunedPages": 28,
   "status": "healthy"
 }
