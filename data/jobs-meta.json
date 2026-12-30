@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T09:07:20.897Z",
-  "totalJobs": 231,
-  "publishedCount": 231,
-  "quarantinedCount": 372,
-  "reviewCount": 372,
-  "privateCount": 231,
+  "updatedAt": "2026-12-30T20:38:06.813Z",
+  "totalJobs": 248,
+  "publishedCount": 248,
+  "quarantinedCount": 389,
+  "reviewCount": 389,
+  "privateCount": 248,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 4
+      "fetched": 3
     },
     {
       "source": "ashby-astronomer",
@@ -305,7 +305,7 @@
       "source": "ashby-harvey",
       "name": "Harvey",
       "kind": "ashby",
-      "fetched": 2
+      "fetched": 3
     },
     {
       "source": "ashby-hex",
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 2
     },
     {
       "source": "gh-adyen",
@@ -863,7 +863,7 @@
       "source": "gh-affirm",
       "name": "Affirm",
       "kind": "greenhouse",
-      "fetched": 21
+      "fetched": 19
     },
     {
       "source": "gh-affle",
@@ -911,7 +911,7 @@
       "source": "gh-appsflyer",
       "name": "AppsFlyer",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-asana",
@@ -1151,7 +1151,7 @@
       "source": "gh-five9",
       "name": "Five9",
       "kind": "greenhouse",
-      "fetched": 5
+      "fetched": 6
     },
     {
       "source": "gh-fivetran",
@@ -1193,7 +1193,7 @@
       "source": "gh-groww",
       "name": "Groww",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 4
     },
     {
       "source": "gh-gusto",
@@ -1325,7 +1325,7 @@
       "source": "gh-monzo",
       "name": "Monzo",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 1
     },
     {
       "source": "gh-n26",
@@ -1445,7 +1445,7 @@
       "source": "gh-razorpay",
       "name": "Razorpay",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-reddit",
@@ -1475,7 +1475,7 @@
       "source": "gh-roblox",
       "name": "Roblox",
       "kind": "greenhouse",
-      "fetched": 12
+      "fetched": 13
     },
     {
       "source": "gh-rti",
@@ -1691,7 +1691,7 @@
       "source": "gh-zscaler",
       "name": "Zscaler",
       "kind": "greenhouse",
-      "fetched": 9
+      "fetched": 8
     },
     {
       "source": "govt-bpcl",
@@ -1717,7 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 12
     },
     {
       "source": "govt-iocl",
@@ -1747,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -1916,7 +1917,7 @@
       "source": "keka-impronics",
       "name": "Impronics",
       "kind": "keka",
-      "fetched": 20
+      "fetched": 19
     },
     {
       "source": "keka-inito",
@@ -2096,7 +2097,7 @@
       "source": "keka-talakunchi",
       "name": "Talakunchi",
       "kind": "keka",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "keka-tarento",
@@ -2450,7 +2451,7 @@
       "source": "lever-meesho",
       "name": "Meesho",
       "kind": "lever",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "lever-mindtickle",
@@ -2498,7 +2499,7 @@
       "source": "lever-neuron7",
       "name": "Neuron7.ai",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "lever-octoenergy",
@@ -2534,13 +2535,13 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 27
     },
     {
       "source": "lever-pigment",
       "name": "Pigment",
       "kind": "lever",
-      "fetched": 2
+      "fetched": 0
     },
     {
       "source": "lever-plivo",
@@ -2720,7 +2721,7 @@
       "source": "lever-weekdayworks",
       "name": "Weekday",
       "kind": "lever",
-      "fetched": 15
+      "fetched": 16
     },
     {
       "source": "lever-workwave",
@@ -2732,7 +2733,7 @@
       "source": "lever-xsolla",
       "name": "Xsolla",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 4
     },
     {
       "source": "lever-yuno",
@@ -2762,6 +2763,7 @@
   "sitesSkippedByRobots": [
     "BPCL",
     "C-DAC",
+    "SBI",
     "UPSC"
   ],
   "sitesWithErrors": [],
