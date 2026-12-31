@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T09:06:11.217Z",
-  "totalJobs": 245,
-  "publishedCount": 245,
-  "quarantinedCount": 399,
-  "reviewCount": 399,
-  "privateCount": 245,
+  "updatedAt": "2026-12-31T20:50:31.976Z",
+  "totalJobs": 247,
+  "publishedCount": 247,
+  "quarantinedCount": 377,
+  "reviewCount": 377,
+  "privateCount": 247,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -851,7 +851,7 @@
       "source": "gh-6sense",
       "name": "6sense",
       "kind": "greenhouse",
-      "fetched": 2
+      "fetched": 1
     },
     {
       "source": "gh-adyen",
@@ -941,7 +941,7 @@
       "source": "gh-branch",
       "name": "Branch",
       "kind": "greenhouse",
-      "fetched": 1
+      "fetched": 0
     },
     {
       "source": "gh-braze",
@@ -1151,7 +1151,7 @@
       "source": "gh-five9",
       "name": "Five9",
       "kind": "greenhouse",
-      "fetched": 6
+      "fetched": 5
     },
     {
       "source": "gh-fivetran",
@@ -1649,7 +1649,7 @@
       "source": "gh-vercel",
       "name": "Vercel",
       "kind": "greenhouse",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "gh-webflow",
@@ -1717,7 +1717,8 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 16
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-iocl",
@@ -1747,8 +1748,7 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 0
     },
     {
       "source": "govt-upsc",
@@ -2762,11 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "SBI",
-    "UPSC",
-    "C-DAC"
+    "C-DAC",
+    "IBPS",
+    "UPSC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 0,
+  "prunedPages": 22,
   "status": "healthy"
 }
