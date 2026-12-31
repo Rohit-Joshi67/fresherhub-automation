@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-30T20:38:06.813Z",
-  "totalJobs": 248,
-  "publishedCount": 248,
-  "quarantinedCount": 389,
-  "reviewCount": 389,
-  "privateCount": 248,
+  "updatedAt": "2026-12-31T09:06:11.217Z",
+  "totalJobs": 245,
+  "publishedCount": 245,
+  "quarantinedCount": 399,
+  "reviewCount": 399,
+  "privateCount": 245,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -59,7 +59,7 @@
       "source": "ashby-ashby",
       "name": "Ashby",
       "kind": "ashby",
-      "fetched": 3
+      "fetched": 2
     },
     {
       "source": "ashby-astronomer",
@@ -593,7 +593,7 @@
       "source": "ashby-ramp",
       "name": "Ramp",
       "kind": "ashby",
-      "fetched": 12
+      "fetched": 11
     },
     {
       "source": "ashby-rasa",
@@ -1691,7 +1691,7 @@
       "source": "gh-zscaler",
       "name": "Zscaler",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 7
     },
     {
       "source": "govt-bpcl",
@@ -1717,7 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 12
+      "fetched": 16
     },
     {
       "source": "govt-iocl",
@@ -2451,7 +2451,7 @@
       "source": "lever-meesho",
       "name": "Meesho",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 1
     },
     {
       "source": "lever-mindtickle",
@@ -2499,7 +2499,7 @@
       "source": "lever-neuron7",
       "name": "Neuron7.ai",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "lever-octoenergy",
@@ -2535,13 +2535,13 @@
       "source": "lever-paytm",
       "name": "Paytm",
       "kind": "lever",
-      "fetched": 27
+      "fetched": 28
     },
     {
       "source": "lever-pigment",
       "name": "Pigment",
       "kind": "lever",
-      "fetched": 0
+      "fetched": 2
     },
     {
       "source": "lever-plivo",
@@ -2762,11 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "C-DAC",
     "SBI",
-    "UPSC"
+    "UPSC",
+    "C-DAC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 28,
+  "prunedPages": 0,
   "status": "healthy"
 }
