@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-31T20:50:31.976Z",
-  "totalJobs": 247,
-  "publishedCount": 247,
-  "quarantinedCount": 377,
-  "reviewCount": 377,
-  "privateCount": 247,
+  "updatedAt": "2027-01-01T09:30:07.606Z",
+  "totalJobs": 241,
+  "publishedCount": 241,
+  "quarantinedCount": 397,
+  "reviewCount": 397,
+  "privateCount": 241,
   "govtCount": 0,
   "sourceCounts": [
     {
@@ -1097,7 +1097,7 @@
       "source": "gh-dropbox",
       "name": "Dropbox",
       "kind": "greenhouse",
-      "fetched": 8
+      "fetched": 9
     },
     {
       "source": "gh-druva",
@@ -1717,8 +1717,7 @@
       "source": "govt-ibps",
       "name": "IBPS",
       "kind": "govt",
-      "fetched": 0,
-      "skipped": "robots"
+      "fetched": 13
     },
     {
       "source": "govt-iocl",
@@ -1748,7 +1747,8 @@
       "source": "govt-sbi",
       "name": "SBI",
       "kind": "govt",
-      "fetched": 0
+      "fetched": 0,
+      "skipped": "robots"
     },
     {
       "source": "govt-upsc",
@@ -2762,11 +2762,11 @@
   ],
   "sitesSkippedByRobots": [
     "BPCL",
-    "C-DAC",
-    "IBPS",
-    "UPSC"
+    "SBI",
+    "UPSC",
+    "C-DAC"
   ],
   "sitesWithErrors": [],
-  "prunedPages": 22,
+  "prunedPages": 38,
   "status": "healthy"
 }
